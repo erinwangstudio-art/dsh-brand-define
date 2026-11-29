@@ -1,5 +1,5 @@
-# dsh-logo-swap bundle patch layer.
+# dsh-brand-define bundle patch layer.
 # Inserts one loader entry so the DSH host loads this package as a plugin.
 - insert:
-    - id: logo-swap
-      name: 'dsh-logo-swap'
+    - id: brand-define
+      name: 'dsh-brand-define'

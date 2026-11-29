@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Brand Customization",
+    "description": "Customize the sidebar logo and wordmark, new-chat logo, welcome headline, preview badge, blank-home background, plus the running status label and whale icon from DSH Settings → Brand Customization. Supports static images and GIFs up to 4 MiB; configuration stays on this device. Running status replacement depends on the current DSH DOM and may need adaptation after upgrades."
+  }
+}

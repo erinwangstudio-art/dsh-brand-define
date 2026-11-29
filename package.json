@@ -1,23 +1,27 @@
 {
-  "name": "dsh-logo-swap",
-  "description": "DeepSeek Harness 品牌自定义插件：替换侧栏 Logo、品牌字标、对话页 Logo、欢迎语标语；预览版徽章支持官方/隐藏/自定义文字三模式。出厂预设可通过源码常量或设置面板修改。纯前端注入，不修改任何安装文件，DSH 升级不受影响。",
-  "version": "1.0.0",
+  "name": "dsh-brand-define",
+  "description": "DeepSeek Harness 品牌自定义插件：在设置中替换侧栏 Logo、品牌字标、对话首页 Logo、欢迎语标语、预览版徽章、首页背景，以及生成中的状态文案与鲸鱼图标。支持静态图片与 GIF，纯前端注入，不修改安装文件。",
+  "version": "1.4.5",
   "type": "module",
   "main": "lib/index.js",
-  "icon": "./icon.svg",
+  "icon": "./icon.webp",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
   },
   "files": [
-    "icon.svg",
+    "icon.webp",
     "icon.png",
+    "icon.svg",
     "lib/index.js",
     "lib/client.js",
     "lib/wm-paths.json",
     "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
     "README.md",
     "package.json",
     "LICENSE"

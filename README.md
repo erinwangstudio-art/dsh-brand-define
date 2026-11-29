@@ -7,6 +7,7 @@
 <p align="center">
   <strong>把 DeepSeek Harness 调成你的样子。</strong><br>
   自定义品牌图像、欢迎语、首页背景和生成中状态。
+  常用场景：把DeepSeek Harness 换成自己工作室/品牌的视觉。
 </p>
 
 <p align="center">
@@ -28,7 +29,7 @@
 
 ## 在哪里使用
 
-安装并启用后，打开 **DSH 设置 → 品牌自定义**。所有配置都集中在这个设置分区内；图片导入后立即生效，文案修改后点击「应用」。
+安装插件并启用后，打开 **DSH 设置 → 品牌自定义**。所有配置都集中在这个设置分区内；图片导入后立即生效，文案修改后点击「应用」。
 
 ## 可以自定义什么
 
@@ -44,18 +45,22 @@
 
 ## 安装
 
-在 DSH Desktop 中安装 Git 仓库版本：
+### 方式一：让 DSH 帮你装
 
-```bash
+打开 DSH，把下面这段话发给 Agent，它会自动完成安装：
+
+> 请帮我安装 dsh-brand-define 插件。仓库地址是
+> https://github.com/erinwangstudio-art/dsh-brand-define，
+> 请用 `dsh plugin --profile desktop add https://github.com/erinwangstudio-art/dsh-brand-define.git`
+
+Agent 执行安装时可能会弹窗请求批准，点同意即可。
+本插件没有构建脚本，不需要额外的构建授权。
+
+### 方式二：手动安装
+
+在终端里执行：
+
 dsh plugin --profile desktop add https://github.com/erinwangstudio-art/dsh-brand-define.git
-```
-
-如果当前 DSH 版本不支持 Git 安装，可克隆仓库后安装本地目录：
-
-```bash
-git clone https://github.com/erinwangstudio-art/dsh-brand-define.git
-dsh plugin --profile desktop add ./dsh-brand-define
-```
 
 安装后重启 DSH，进入 **设置 → 品牌自定义** 开始配置。若尚未发布到该 Git 地址，请将命令中的仓库地址替换为实际发布地址。
 
@@ -67,6 +72,10 @@ dsh plugin --profile desktop add ./dsh-brand-define
 
 ## 兼容性说明
 
+兼容版本：DSH Desktop >= 0.2.0
+
+已验证系统：macOS
+
 插件通过 DSH 的界面扩展点修改品牌和首页内容，不修改 DSH 安装包、应用图标、托盘图标或 macOS 应用名称。
 
 「深度求索中」的文案和鲸鱼图标替换依赖当前运行状态 DOM 结构；DSH 大版本更新后可能需要适配。若遇到不生效或显示异常，请先恢复官方状态，再检查插件兼容版本。
@@ -76,3 +85,22 @@ dsh plugin --profile desktop add ./dsh-brand-define
 基于 [charce526/dsh-logo-swap](https://github.com/charce526/dsh-logo-swap)（MIT）派生。
 
 [MIT License](./LICENSE)
+
+## 反馈与问题
+
+遇到问题、有建议，或者想让我支持新的自定义项？欢迎去 GitHub Issues 告诉我：
+
+[🐛 提交 Issue](https://github.com/erinwangstudio-art/dsh-brand-define/issues)
+
+
+### 为了让问题更快被定位，麻烦附上
+
+- DSH 版本
+- macOS 版本
+- 出问题的配置项
+- 出问题的界面截图
+
+### 也欢迎 PR
+
+想加新的自定义项、修兼容问题、或者改进文档，直接提 PR 就好。 🙌
+

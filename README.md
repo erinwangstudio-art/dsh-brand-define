@@ -6,9 +6,7 @@
 
 <p align="center">
   <strong>把 DeepSeek Harness 调成你的样子。</strong><br>
-  自定义品牌图像、欢迎语、首页背景和生成中状态。
-  
-  常用场景：把DeepSeek Harness 换成自己工作室/品牌的视觉。
+  自定义品牌图像、欢迎语、首页背景和生成中状态。用自己工作室/品牌的视觉打开DSH。
 </p>
 
 <p align="center">

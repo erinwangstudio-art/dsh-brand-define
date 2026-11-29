@@ -10,11 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="./docs/readme-hero.svg" width="100%" alt="dsh-brand-define 品牌自定义示例：自定义欢迎语和生成中状态鲸鱼图标">
-</p>
-
-<p align="center">
-  <img src="./docs/readme-badges.svg" width="100%" alt="版本 1.4.5，目标 DSH Desktop，已在 macOS 核对，MIT 许可">
+  <img src="https://img.shields.io/badge/version-1.4.5-blue" alt="版本 1.4.5">
+  <img src="https://img.shields.io/badge/DSH-Desktop-4b6bdb" alt="DSH Desktop 插件">
+  <img src="https://img.shields.io/badge/macOS-compatible-555555?logo=apple" alt="macOS 兼容">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT 许可证">
 </p>
 
 ## 效果示例

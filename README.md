@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/version-1.4.5-blue" alt="版本 1.4.5">
   <img src="https://img.shields.io/badge/DSH-Desktop-4b6bdb" alt="DSH Desktop 插件">
   <img src="https://img.shields.io/badge/macOS-compatible-555555?logo=apple" alt="macOS 兼容">
+  [![DSH Market 已收录](https://raw.githubusercontent.com/2BingLing/dsh-market/master/assets/readme/badge-listed-zh.svg)](https://dsh.market/)
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT 许可证">
 </p>
 
